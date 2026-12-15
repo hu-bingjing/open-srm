@@ -1,4 +1,4 @@
-FROM public.ecr.aws/docker/library/node:24.22.0-alpine@sha256:44fce696f38ba8c987c4db89954051000bbd05ffd8d8659ba15ed4a8602e937f AS build
+FROM public.ecr.aws/docker/library/node:26.15.0-alpine@sha256:86e5f875d14818ce8131f24a3e8936c20694140045b8f03b645e60534852424e AS build
 WORKDIR /workspace
 COPY package.json package-lock.json .
 RUN npm ci --ignore-scripts --no-fund
